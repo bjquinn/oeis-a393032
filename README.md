@@ -44,6 +44,10 @@ Allow a day or more, about 160 GB of free disk space and at least 8 GiB of RAM a
 
 The [optional compact version](compact/README.md) shares repeated steps in twelve tables. Lean checked all 28 links and the unchanged module that combines them. The complete archive above retains the original proof.
 
+## Faster grid checks
+
+The [optional grid supplement](grids/README.md) brings the three slowest final grid calculations below 26 minutes each in local Lean runs with prebuilt inputs. It also includes a [standalone table proof](grids/Primary480.lean) that uses only the Lean standard library. The original archive remains unchanged.
+
 ## Credit and provenance
 
 Published by [bjquinn](https://github.com/bjquinn) with substantial AI assistance from OpenAI Codex. Alberto Zanoni posed the conjecture and compiled [tables of DE-numbers](https://de-numbers-3.jimdosite.com/duplicates/). JeremyDevs supplied the [Left to Solve Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/oeis-a393032.lean). Its definitions and five-way target were compared with Git blob `af7b20d2ff695fdb21229984cb7479cadcead497`. The upper proof adapts work by Ruiyi Zhang. See the [attribution and change notes](ATTRIBUTION.md) for the sources and the credits for the earlier replay tool. Distributed under the [Apache License 2.0](LICENSE).

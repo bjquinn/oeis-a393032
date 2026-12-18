@@ -1,0 +1,50 @@
+Lean 4.33.1 on Windows x86-64, -j1 -s65536 -DElab.async=false
+
+CompleteGrid420 exit 0 in 1546.09 peak MiB 3659
+'covered420' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CompleteGrid432 exit 0 in 1327.92 peak MiB 3483
+'covered432' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CompleteGrid480 exit 0 in 1259.73 peak MiB 4260
+'covered480' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CompletedGrids exit 0 in 16.5 peak MiB 1516
+'gridProofs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Thin480 exit 0 in 1452.47 peak MiB 4239
+'coveredThin480' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CheckShortGrids exit 0 in 7.62 peak MiB 1521
+'gridProofs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Primary480 exit 0 in 276.45 peak MiB 4725
+'OMA.Linear393032.hB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.primary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.originalMenu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.smallRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256 of the supplement Lean sources and checker
+337dfcb487c40bc1a9e26f58463fbcd78e26666b47e65502f576aa92c3181d2d  Code.lean
+5a2bbb2fc9d0b7689af98e5017294befe05636b43723c68b5f0a999e28caaaaa  Pruned.lean
+810d0e11226d03d306591d04c64719a6a11d87b4deb14c3be641d65f00206071  Multi.lean
+d1fa0c04b1591d306627f9a5570fd0a01f2a99084122303c100589ceefc3cf6b  CompleteGrid420.lean
+6f4834bdb9f7a5673d47f55de6fe70ba41ff6b42863f17e4dfda1e2902b44546  CompleteGrid432.lean
+0e3630d548a30bdf7f0ae029b340418c4b9ef726206cf3f482ed4741f2937348  CompleteGrid480.lean
+29defaaeeee4061f40e76c9597db019bcf085fccef3b662551ad7dcd39d68e35  Thin480.lean
+efe2d0cc2776a81a6e4f5dbfab01f23684518cdea5071a77584b8707d06e069f  Primary480.lean
+9879e20db2319cb251a178cfcb36e5477899224c0834dffc1aa30e6d19c48bb4  recheck.py
