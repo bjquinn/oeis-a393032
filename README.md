@@ -40,6 +40,10 @@ lake env python SOURCE/proofD6393032.py OUTPUT
 
 Allow a day or more, about 160 GB of free disk space and at least 8 GiB of RAM available to Lean, in addition to system needs. Scripts generate witnesses and Lean code, including temporary modules. The Lean kernel checks the proof terms. The full local build was staged and resumable. We rechecked the archive, selected builds and final modules. An independent full rebuild and external review are welcome. This release makes no claim of acceptance by Left to Solve.
 
+## Smaller upper-bound certificates
+
+The [optional compact version](compact/README.md) shares repeated steps in twelve tables. Lean checked all 28 links and the unchanged module that combines them. The complete archive above retains the original proof.
+
 ## Credit and provenance
 
 Published by [bjquinn](https://github.com/bjquinn) with substantial AI assistance from OpenAI Codex. Alberto Zanoni posed the conjecture and compiled [tables of DE-numbers](https://de-numbers-3.jimdosite.com/duplicates/). JeremyDevs supplied the [Left to Solve Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/oeis-a393032.lean). Its definitions and five-way target were compared with Git blob `af7b20d2ff695fdb21229984cb7479cadcead497`. The upper proof adapts work by Ruiyi Zhang. See the [attribution and change notes](ATTRIBUTION.md) for the sources and the credits for the earlier replay tool. Distributed under the [Apache License 2.0](LICENSE).

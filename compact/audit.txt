@@ -1,0 +1,83 @@
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step16' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step17' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step18' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step19' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step20' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step21' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step22' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step23' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step24' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step25' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step26' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step27' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step28' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step29' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step30' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step31' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step32' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step33' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step34' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step35' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step36' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step37' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step38' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step39' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step40' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step41' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step42' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.step43' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.fullScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.drop_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.choose_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.mid_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.steps_ok' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.Packed.flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.promote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.ev_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.ev_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.scale_ge_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.scale_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.advance_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.reverse_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.reverse_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.connected' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.exp_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.all_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.first_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.start_bounds' depends on axioms: [propext, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.to_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.end_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.max_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.max_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.from_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.seed_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A393032.Grid.Early.Meet.Radius.GroupsProof.Bands.via_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
