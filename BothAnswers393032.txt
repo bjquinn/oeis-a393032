@@ -1,0 +1,2 @@
+'OMA.S_oeis_a393032.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a393032.both' depends on axioms: [propext, Classical.choice, Quot.sound]
