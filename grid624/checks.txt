@@ -1,0 +1,35 @@
+Standalone check with Lean 4.33.1 on Windows
+lean -s65536 -j1 -DElab.async=false Coverage624.lean
+394341 bytes, SHA-256 008eb8626f2c6eed02e0282eb2dc004d9d2722b5bc74617ed129ac6b040255f7
+Exit 0 in 582.73 seconds, peak 5417 MiB
+
+'OMA.Linear393032.hB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.ok0' depends on axioms: [propext, Quot.sound]
+'OMA.Linear393032.ok2' depends on axioms: [propext, Quot.sound]
+'OMA.Linear393032.ok4' depends on axioms: [propext, Quot.sound]
+'OMA.Linear393032.supply624' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.root16384' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.consolidated624' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.fromScreen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.threeOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.plain624' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Additional check against the archived definitions and literal target
+The grid definitions match the published archive.
+Same624 38563 bytes 81a1425c39ff1ce2e0f2c73a94b960ddc91e1b0da5bf4c8b09aa34f2d4f89504
+'Compare.same' depends on axioms: [propext]
+Elapsed seconds 1.22

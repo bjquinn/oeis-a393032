@@ -56,6 +56,10 @@ The [column proofs](columns/README.md) use only the Lean standard library. They 
 
 The [input proof](inputs/README.md) specifies all 684 projected masks across 56 columns and proves exactly which residues they contain. A 36,775-byte Lean file gives the general argument and the concrete lists of powers. It leaves the ten numerical grid checks as explicit hypotheses. The [original archive](A393032-Both.zip) contains the completed proof.
 
+## A complete standalone grid
+
+The [E = 624 calculation](grid624/README.md) now fits in one Lean file using only the standard library. It builds the tables from the allowed powers, checks all 16,384 cube choices, and proves both the original grid statement and a stronger result using just three of the five columns. The local check took 582.73 seconds and peaked at 5,417 MiB. This covers one of the ten large grids.
+
 ## Credit and provenance
 
 Published by [bjquinn](https://github.com/bjquinn) with substantial AI assistance from OpenAI Codex. Alberto Zanoni posed the conjecture and compiled [tables of DE-numbers](https://de-numbers-3.jimdosite.com/duplicates/). JeremyDevs supplied the [Left to Solve Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/oeis-a393032.lean). Its definitions and five-way target were compared with Git blob `af7b20d2ff695fdb21229984cb7479cadcead497`. The upper proof adapts work by Ruiyi Zhang. See the [attribution and change notes](ATTRIBUTION.md) for the sources and the credits for the earlier replay tool. Distributed under the [Apache License 2.0](LICENSE).
