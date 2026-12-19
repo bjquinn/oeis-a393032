@@ -1,0 +1,22 @@
+10 grids, 56 columns and 684 projected masks
+AllInputs 36775 bytes f791d5836deb5fe89998c13535420ce16499a143788543da4e43e1ac357430c7
+1.81 seconds
+'OMA.Linear393032.Input.exactResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.Input.supplied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.Input.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.Input.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.Input.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.Input.allSupplied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.Input.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+InputLiteral 380975 bytes 08e7f45bcd6eae9492b094be6b9d7924bc83eeb6f74bd2a071fe2a6f9d627c8a
+8.94 seconds
+'OMA.Linear393032.Input.exactResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.Input.supplied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.Input.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.Input.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.Input.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.Input.allSupplied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.Input.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+InputLiteralWrong 380975 bytes 7029c2ef3b759f122d3b1e35164eb233cddf49b4dd0e9276f548bf3cb8fd796b
+9.34 seconds
+The altered offset was rejected.

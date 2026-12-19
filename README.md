@@ -52,6 +52,10 @@ The [optional grid supplement](grids/README.md) brings the three slowest final g
 
 The [column proofs](columns/README.md) use only the Lean standard library. They compute the missing positions directly from the allowed powers for the first two columns of the E = 480 grid and prove a projection formula for every modulus of at least 2²⁴. Separate checks matched all 34 concrete masks in those two archived columns.
 
+## One rule for the inputs to all ten grids
+
+The [input proof](inputs/README.md) specifies all 684 projected masks across 56 columns and proves exactly which residues they contain. A 36,775-byte Lean file gives the general argument and the concrete lists of powers. It leaves the ten numerical grid checks as explicit hypotheses. The [original archive](A393032-Both.zip) contains the completed proof.
+
 ## Credit and provenance
 
 Published by [bjquinn](https://github.com/bjquinn) with substantial AI assistance from OpenAI Codex. Alberto Zanoni posed the conjecture and compiled [tables of DE-numbers](https://de-numbers-3.jimdosite.com/duplicates/). JeremyDevs supplied the [Left to Solve Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/oeis-a393032.lean). Its definitions and five-way target were compared with Git blob `af7b20d2ff695fdb21229984cb7479cadcead497`. The upper proof adapts work by Ruiyi Zhang. See the [attribution and change notes](ATTRIBUTION.md) for the sources and the credits for the earlier replay tool. Distributed under the [Apache License 2.0](LICENSE).
