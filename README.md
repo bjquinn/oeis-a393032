@@ -48,6 +48,10 @@ The [optional compact version](compact/README.md) shares repeated steps in twelv
 
 The [optional grid supplement](grids/README.md) brings the three slowest final grid calculations below 26 minutes each in local Lean runs with prebuilt inputs. It also includes a [standalone table proof](grids/Primary480.lean) that uses only the Lean standard library. The original archive remains unchanged.
 
+## Standalone calculations for two columns
+
+The [column proofs](columns/README.md) use only the Lean standard library. They compute the missing positions directly from the allowed powers for the first two columns of the E = 480 grid and prove a projection formula for every modulus of at least 2²⁴. Separate checks matched all 34 concrete masks in those two archived columns.
+
 ## Credit and provenance
 
 Published by [bjquinn](https://github.com/bjquinn) with substantial AI assistance from OpenAI Codex. Alberto Zanoni posed the conjecture and compiled [tables of DE-numbers](https://de-numbers-3.jimdosite.com/duplicates/). JeremyDevs supplied the [Left to Solve Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/oeis-a393032.lean). Its definitions and five-way target were compared with Git blob `af7b20d2ff695fdb21229984cb7479cadcead497`. The upper proof adapts work by Ruiyi Zhang. See the [attribution and change notes](ATTRIBUTION.md) for the sources and the credits for the earlier replay tool. Distributed under the [Apache License 2.0](LICENSE).

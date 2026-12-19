@@ -1,0 +1,75 @@
+Lean 4.33.1, x86-64 Windows. Single thread, -s65536, -DElab.async=false.
+
+UniversalFirst exit 0 in 709.23 peak MiB 5293
+'OMA.Linear393032.hB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.firstColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniversalSecond exit 0 in 469.84 peak MiB 4508
+'OMA.Dense480.hB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.hO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dense480.secondColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ListCompare exit 0 in 716.39 peak MiB 5295
+'OMA.Linear393032.hB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.hM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Linear393032.firstColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalList.sameHoles' depends on axioms: [propext, Quot.sound]
+
+Archive comparison
+FirstColumn480 505196 bytes b91bb58bdbc3fcc28f48ff1bf7351e4857b3605adc0fc098653e51c2b9ab1c1e
+'_private.FirstColumn480.0.OMA.Rebuilt480.firstColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.FirstColumn480.0.same' depends on axioms: [propext]
+740.27 seconds, peak approximately 6692 MiB
+
+Archive comparison
+SecondColumn480 351270 bytes 433ad80992db330d51984ff6f6969e5f6d539f52aa4de0894492fca69643d739
+'_private.SecondColumn480.0.OMA.Dense480.secondColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SecondColumn480.0.same' depends on axioms: [propext]
+625.53 seconds, peak approximately 6821 MiB
+
+SHA-256 of the proof files, comparison input and checker
+8e625db50ccb874af73a60bec92e54b7e92f1f58830c009e261ebdcc4d2e46bc  UniversalFirst.lean
+55d86560ca5721beb63da90d5c0117decd97fed8932b50c1a3991488911a86f5  UniversalSecond.lean
+b91bb58bdbc3fcc28f48ff1bf7351e4857b3605adc0fc098653e51c2b9ab1c1e  FirstColumn480.lean
+433ad80992db330d51984ff6f6969e5f6d539f52aa4de0894492fca69643d739  SecondColumn480.lean
+4686dd32a2ccf1ef57893e4a46e7be146ab5f056eb127ccd87439868784e01ae  ListCompare.lean
+32a86a476750a4e8304d013bcb8fda985ba7971ca1381eb49a679067569d0709  check.py
